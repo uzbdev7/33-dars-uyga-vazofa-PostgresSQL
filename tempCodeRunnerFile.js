@@ -1,0 +1,1 @@
+    const res = await pool.query("SELECT * FROM users;");

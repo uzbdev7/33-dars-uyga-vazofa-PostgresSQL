@@ -1,0 +1,17 @@
+{
+  "dependencies": {
+    "pg": "^8.16.3"
+  },
+  "name": "33-dars-uyga-vazifa",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "devDependencies": {},
+  "scripts": {
+    "start": "node index.js",
+    "dev":"node --watch index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
